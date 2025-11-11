@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <body>
+    <h1>The console object</h1>
+    <h2>The trace() Method</h2>
+    <p>Clicking "start Trace" calls function, which calls another function, which calls console.trace(), which displays the trace in console</p>
+    <p>Remember to open the console (press F12) before you click "Start Trace</p>
+    <button onclick="myFunction()">Start Trace</button>
+    <script>
+        function myFunction() {
+            myOtherFunction();
+        }
+
+        function myOtherFunction() {
+            console.trace();
+        }
+    </script>
+    </body>
+</html>

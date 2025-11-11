@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>push() Examples with Objects</title>
+    </head>
+    <body>
+        <script>
+            var student = [
+                { name: "David Rayy",age: 12 },
+                { name: "John Doe", age: 13 },
+                { name: "Jai Rayy", age: 14 }
+            ];
+            console.log(student);
+            student.push({ name: "Doraemon", age: 15 });
+            student.push({ name: "Nobita", age: 16 });
+            for (var a = 0; a < student.length; a++) {
+                document.write(student[a].name + " " + student[a].age + "<br>");
+                
+            }
+        </script>
+    
+</html>

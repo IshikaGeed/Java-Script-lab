@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1> Are you on time??? </h1>
+        <button onclick="addHeading()">Add heading</button>
+        <script>
+            function addHeading() {
+                let newElement = document.createElement("h2");
+                newElement.innerHTML = "OOPS you are late!!!!";
+                document.body.appendChild(newElement);
+                
+            }
+        </script>
+    </body>
+</html>
